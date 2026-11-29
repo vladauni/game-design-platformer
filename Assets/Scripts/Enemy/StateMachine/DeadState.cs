@@ -9,6 +9,9 @@ public class DeadState : IState
     {
         ctx.Stop();
         ctx.Animator.SetTrigger("Die");
+
+        ctx.Body.linearVelocity = Vector2.zero;
+        ctx.Body.simulated = false;
     }
 
     public void Tick() { }   // кінцевий стан: виходу немає і не має бути
