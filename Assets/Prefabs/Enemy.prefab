@@ -118,7 +118,7 @@ Transform:
   m_GameObject: {fileID: 4653547283102605383}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0.39, y: 0.52, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -168,6 +168,7 @@ GameObject:
   - component: {fileID: 5934287958380231884}
   - component: {fileID: 7155501947760171030}
   - component: {fileID: 3249891573452370329}
+  - component: {fileID: 5956384041999912218}
   m_Layer: 8
   m_Name: Enemy
   m_TagString: Untagged
@@ -256,8 +257,8 @@ CapsuleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
-  m_Size: {x: 0.5, y: 1}
+  m_Offset: {x: 0, y: 0.5}
+  m_Size: {x: 0.8, y: 1}
   m_Direction: 0
 --- !u!82 &7155501947760171030
 AudioSource:
@@ -380,3 +381,20 @@ MonoBehaviour:
     serializedVersion: 2
     m_Bits: 512
   audioSource: {fileID: 7155501947760171030}
+--- !u!114 &5956384041999912218
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6229980244495145750}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 5529990465d6f2d46888b831946bf01a, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnemyHealth
+  maxHealth: 30
+  invulnerableTime: 0.6
+  knockbackForce: 8
+  controller: {fileID: 3249891573452370329}
+  hitbox: {fileID: 5934287958380231884}
