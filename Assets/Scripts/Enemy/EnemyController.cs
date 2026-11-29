@@ -45,7 +45,7 @@ public class EnemyController : MonoBehaviour
         Target = GameObject.FindGameObjectWithTag("Player").transform;
 
         // ↓ РОЗКОМЕНТУВАТИ НА КРОЦІ 10, коли з'явиться клас Health
-        // GetComponent<Health>().Configure(stats.maxHealth);
+         GetComponent<Health>().Configure(stats.maxHealth);
 
         // Вигляд теж приходить з ассета — тому другий тип ворога
         // не потребує ні нових спрайтів, ні нових анімацій
@@ -142,11 +142,11 @@ public class EnemyController : MonoBehaviour
     public void DealDamage()
     {
         // ↓ РОЗКОМЕНТУВАТИ НА КРОЦІ 10
-        // Collider2D hit = Physics2D.OverlapCircle(
-        //     attackPoint.position, stats.attackRadius, damageableLayers);
-        //
-        // if (hit != null && hit.TryGetComponent(out IDamageable target))
-        //     target.TakeDamage(stats.damage, transform.position);
+        Collider2D hit = Physics2D.OverlapCircle(
+             attackPoint.position, stats.attackRadius, damageableLayers);
+        
+        if (hit != null && hit.TryGetComponent(out IDamageable target))
+            target.TakeDamage(stats.damage, transform.position);
     }
 
     // Щоб бачити радіуси й датчики у вікні Scene
