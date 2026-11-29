@@ -266311,7 +266311,7 @@ Transform:
   m_GameObject: {fileID: 1107932593}
   serializedVersion: 2
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
-  m_LocalPosition: {x: -13.380968, y: -4.8651924, z: -10}
+  m_LocalPosition: {x: -14.875898, y: -4.8651924, z: -10}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -267942,6 +267942,8 @@ MonoBehaviour:
   invulnerableTime: 0.6
   knockbackForce: 8
   respawn: {fileID: 1437354681}
+  healthChanged: {fileID: 11400000, guid: 0c9340dc28cfd2a46b8a64ee62e65da2, type: 2}
+  maxHealthChanged: {fileID: 11400000, guid: 4f4a5c2117c882b4aa01d98e71f2b89e, type: 2}
 --- !u!114 &1437354684
 MonoBehaviour:
   m_ObjectHideFlags: 0
