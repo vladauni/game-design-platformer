@@ -27,6 +27,7 @@ public class PlayerController : MonoBehaviour
 
     private void Update()
     {
+        if (PauseController.IsPaused) return;
         isGrounded = CheckGround();
         UpdateFootsteps();
         CheckLanding();
