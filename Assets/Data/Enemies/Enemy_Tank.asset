@@ -28,5 +28,5 @@ MonoBehaviour:
   hurtTime: 0.3
   tint: {r: 0.19571531, g: 0.19324312, b: 0.3132075, a: 1}
   sizeScale: 1.35
-  telegraphSfx: {fileID: 0}
+  telegraphSfx: {fileID: 8300000, guid: 43a7af2dc4625fd488374f43c3854c8e, type: 3}
   ranged: 0
